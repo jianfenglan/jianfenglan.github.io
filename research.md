@@ -5,7 +5,7 @@ author_profile: true
 ---
 
 <section class="research-v3-intro" aria-label="Research overview">
-  <p>My work sits at the intersection of human-AI communication and media psychology. Specifically, I am interested in how people form intimate relationships with AI systems, how these relationships persist or shift as the underlying technology evolves, and how emerging media reshape practices around mourning, memory, and digital immortality. I also examine the governance and political economy of AI platforms, integrating qualitative, quantitative, and mixed-methods approaches to investigate the psychological, relational, and institutional dimensions of human–AI interaction.</p>
+  <p>My work sits at the intersection of human-AI communication and media psychology, and draws on science communication and STS. I am interested in how people form intimate relationships with AI systems, how these relationships persist or shift as the underlying technology evolves, and how emerging media reshape practices around mourning, memory, and digital immortality. Running through these projects is a broader concern with responsible and explainable AI, which has also led me to study how AI platforms are governed. I work with qualitative, quantitative, and mixed methods.</p>
 </section>
 
 <div class="research-page">
