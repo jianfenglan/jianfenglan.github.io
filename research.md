@@ -22,8 +22,10 @@ author_profile: true
         <span class="publication-title">制造理想他者：<span class="cjk-latin" lang="zh-CN">AI</span>陪伴应用的媒介多重性与平台可供性研究.</span>
         <span class="publication-authors">牟怡, <span class="my-name">蓝剑锋</span>, 邓凯鑫</span>
         <span class="publication-journal-row">
-          <em>新闻爱好者</em>
-          <span class="publication-status">(Forthcoming)</span>
+        <em>新闻爱好者</em>
+        <a class="publication-doi-link" href="{{ '/files/制造理想他者.pdf' | relative_url }}" target="_blank" rel="noopener" aria-label="View PDF">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
         </span>
         <details class="publication-note-toggle">
           <summary>Reading note</summary>
